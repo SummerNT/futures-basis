@@ -59190,5 +59190,201 @@
     "pre_settle": 5934.2
    }
   ]
+ },
+ "2026-12-02": {
+  "futures": [
+   {
+    "code": "IC2612",
+    "open": 6502.0,
+    "high": 6586.6,
+    "low": 6450.0,
+    "volume": 105372,
+    "amount": 13732427.016,
+    "oi": 156915,
+    "close": 6505.0,
+    "settle": 6522.2,
+    "pre_settle": 6465.0
+   },
+   {
+    "code": "IC2701",
+    "open": 6461.0,
+    "high": 6533.2,
+    "low": 6397.8,
+    "volume": 6260,
+    "amount": 809162.276,
+    "oi": 10622,
+    "close": 6452.0,
+    "settle": 6466.4,
+    "pre_settle": 6406.8
+   },
+   {
+    "code": "IC2703",
+    "open": 6340.0,
+    "high": 6426.0,
+    "low": 6290.6,
+    "volume": 38034,
+    "amount": 4836164.644,
+    "oi": 89654,
+    "close": 6338.0,
+    "settle": 6358.4,
+    "pre_settle": 6307.4
+   },
+   {
+    "code": "IC2706",
+    "open": 6170.0,
+    "high": 6253.0,
+    "low": 6124.6,
+    "volume": 13831,
+    "amount": 1712016.76,
+    "oi": 40410,
+    "close": 6162.0,
+    "settle": 6182.4,
+    "pre_settle": 6134.6
+   },
+   {
+    "code": "IF2612",
+    "open": 4065.0,
+    "high": 4073.8,
+    "low": 4032.8,
+    "volume": 65344,
+    "amount": 7946819.814,
+    "oi": 150550,
+    "close": 4052.8,
+    "settle": 4055.2,
+    "pre_settle": 4059.8
+   },
+   {
+    "code": "IF2701",
+    "open": 4039.8,
+    "high": 4046.0,
+    "low": 4005.4,
+    "volume": 6794,
+    "amount": 820933.218,
+    "oi": 13451,
+    "close": 4024.6,
+    "settle": 4026.8,
+    "pre_settle": 4031.2
+   },
+   {
+    "code": "IF2703",
+    "open": 3988.0,
+    "high": 3998.6,
+    "low": 3957.2,
+    "volume": 21437,
+    "amount": 2558441.796,
+    "oi": 96004,
+    "close": 3973.2,
+    "settle": 3978.2,
+    "pre_settle": 3983.0
+   },
+   {
+    "code": "IF2706",
+    "open": 3906.0,
+    "high": 3920.8,
+    "low": 3879.4,
+    "volume": 7472,
+    "amount": 874216.956,
+    "oi": 42951,
+    "close": 3898.4,
+    "settle": 3900.8,
+    "pre_settle": 3904.0
+   },
+   {
+    "code": "IH2612",
+    "open": 2821.4,
+    "high": 2828.0,
+    "low": 2805.0,
+    "volume": 28762,
+    "amount": 2431005.594,
+    "oi": 55631,
+    "close": 2822.0,
+    "settle": 2822.8,
+    "pre_settle": 2819.0
+   },
+   {
+    "code": "IH2701",
+    "open": 2793.0,
+    "high": 2805.0,
+    "low": 2783.2,
+    "volume": 3365,
+    "amount": 282001.08,
+    "oi": 5203,
+    "close": 2798.0,
+    "settle": 2799.4,
+    "pre_settle": 2795.8
+   },
+   {
+    "code": "IH2703",
+    "open": 2751.6,
+    "high": 2758.6,
+    "low": 2738.6,
+    "volume": 9255,
+    "amount": 763212.474,
+    "oi": 33628,
+    "close": 2752.0,
+    "settle": 2753.4,
+    "pre_settle": 2751.6
+   },
+   {
+    "code": "IH2706",
+    "open": 2703.0,
+    "high": 2711.8,
+    "low": 2692.6,
+    "volume": 2479,
+    "amount": 200969.73,
+    "oi": 9346,
+    "close": 2705.8,
+    "settle": 2707.0,
+    "pre_settle": 2706.6
+   },
+   {
+    "code": "IM2612",
+    "open": 6223.0,
+    "high": 6316.0,
+    "low": 6166.0,
+    "volume": 230975,
+    "amount": 28812684.968,
+    "oi": 284070,
+    "close": 6231.8,
+    "settle": 6250.6,
+    "pre_settle": 6172.2
+   },
+   {
+    "code": "IM2701",
+    "open": 6179.0,
+    "high": 6267.0,
+    "low": 6116.2,
+    "volume": 15219,
+    "amount": 1883906.148,
+    "oi": 21484,
+    "close": 6175.4,
+    "settle": 6198.8,
+    "pre_settle": 6121.4
+   },
+   {
+    "code": "IM2703",
+    "open": 6059.4,
+    "high": 6160.0,
+    "low": 6011.0,
+    "volume": 86977,
+    "amount": 10578542.196,
+    "oi": 147794,
+    "close": 6071.0,
+    "settle": 6093.4,
+    "pre_settle": 6015.2
+   },
+   {
+    "code": "IM2706",
+    "open": 5882.4,
+    "high": 5990.0,
+    "low": 5844.0,
+    "volume": 32158,
+    "amount": 3802358.708,
+    "oi": 84583,
+    "close": 5900.2,
+    "settle": 5921.0,
+    "pre_settle": 5846.2
+   }
+  ]
  }
 }
